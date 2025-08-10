@@ -1,0 +1,6 @@
+[plugin]
+deps = [{ use = "AnirudhG07/rich-preview", rev = "8be4d27" }, { use = "boydaihungst/mediainfo", rev = "ddfd5ec" }]
+
+
+[flavor]
+deps = []
